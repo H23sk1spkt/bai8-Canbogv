@@ -34,7 +34,7 @@ public class QLCB {
         System.out.println("CAN BO CO LUONG THUC > 8,000,000");
         boolean found = false;
         for (CBGV cb : dscb) {
-            if (cb.tinhLuongThuc() > 8000000) {
+            if (cb.tinhLuongThuc_103() > 8000000) {
                 cb.hienthi();
                 System.out.println("------------------------");
                 found = true;
